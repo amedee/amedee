@@ -57,11 +57,11 @@ Recently I’ve also started exploring AI integration in development workflows �
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Don’t Confuse Capability with Progress](https://amedee.be/dont-confuse-capability-with-progress/)
 - [Fighting AI-generated comment spam on WordPress](https://amedee.be/fighting-ai-generated-comment-spam-on-wordpress/)
 - [Goodbye, Node.js — and Good Riddance to Dependency Hell](https://amedee.be/goodbye-node-js-and-good-riddance-to-dependency-hell/)
 - [Do I Really Need AI for Automatic Dependency Updates?](https://amedee.be/do-i-really-need-ai-for-automatic-dependency-updates/)
 - [Neurotypical Spectrum Disorder &lpar;NTSD&rpar;](https://amedee.be/neurotypical-spectrum-disorder-ntsd/)
-- [sort -u vs sort | uniq: a tiny Linux fork in the road](https://amedee.be/sort-u-vs-sort-uniq-a-tiny-linux-fork-in-the-road/)
 <!-- BLOG-POST-LIST:END -->
 
 - [more blog posts...](https://amedee.be)
